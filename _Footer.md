@@ -1,1 +1,1 @@
-Made by Ward Truyen
+This project is made as a sample to how Java 11 works, with Maven and Git. This project is intended for educational purposes.
